@@ -57,7 +57,6 @@
         dlg.querySelector('h2').textContent = L.title;
         document.body.appendChild(dlg);
         dlg.querySelector('.modal-close').addEventListener('click', function () { dlg.close(); });
-        dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
         dlg.querySelector('#qr-copy').addEventListener('click', function () { copyText(dlg.querySelector('#qr-link').value, this); });
         return dlg;
     }

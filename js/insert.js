@@ -6,8 +6,7 @@ $(document).ready(function(){
 	add_link_reset();
 	$('#new_url_form').attr('action', 'javascript:add_link();');
 
-	// Modal: click on backdrop closes it, copy button
-	$('#add-modal').on('click', function(e){ if( e.target === this ) { close_add_modal(); } });
+	// Modal copy button (modals are deliberately not closed by a click on the backdrop)
 	$('#add-result-copy').on('click', function(){ if( window.YourlsQR ) { YourlsQR.copy( $('#add-result-link').val(), this ); } });
 
 	$('input.text').focus(function(){
